@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+.gradle-user-home/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local SDK configuration
+local.properties
+
+# Generated signing material
+*.jks
+*.keystore
